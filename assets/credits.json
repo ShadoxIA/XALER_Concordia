@@ -1,0 +1,54 @@
+{
+  "hero": {
+    "id": "hero",
+    "src": "assets/img/hero.webp",
+    "title": "Smiling Woman",
+    "creator": "Authentic Stock",
+    "creator_url": "https://www.authentic.co",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://stocksnap.io/photo/smiling-woman-FRDOUEB81I",
+    "source": "stocksnap",
+    "usage": "Usada en el hero principal y en la miniatura \"Piel\" de la sección Resultados."
+  },
+  "facial": {
+    "id": "facial",
+    "src": "assets/img/facial.webp",
+    "title": "Beauty Skincare",
+    "creator": "Authentic Stock",
+    "creator_url": "https://www.authentic.co",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://stocksnap.io/photo/beauty-skincare-LRSAT4NCLS",
+    "source": "stocksnap",
+    "usage": "Usada en la miniatura \"Facial\" de Resultados y en la tarjeta de Equipo de especialistas."
+  },
+  "corporal": {
+    "id": "corporal",
+    "src": "assets/img/corporal.webp",
+    "title": "Woman Massage",
+    "creator": "Authentic Stock",
+    "creator_url": "https://www.authentic.co",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://stocksnap.io/photo/woman-massage-VH22RVC5UT",
+    "source": "stocksnap",
+    "usage": "Usada en la sección Sobre Xaler y en la miniatura \"Corporal\" de Resultados."
+  },
+  "resultado-2": {
+    "id": "resultado-2",
+    "src": "assets/img/resultado-2.webp",
+    "title": "Mandarin Oriental London Spa Relaxation Room",
+    "creator": "Mandarin Oriental Hotel Group",
+    "creator_url": "",
+    "license": "by-sa",
+    "license_version": "3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=56759788",
+    "source": "wikimedia",
+    "usage": "Usada en la miniatura \"Bienestar\" de la sección Resultados."
+  }
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Créditos fotográficos · Estética Xaler</title>
+<meta name="robots" content="noindex, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css?v=20260714">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  .credits-page { padding-top: calc(var(--nav-h) + 3rem); padding-bottom: 5rem; max-width: 760px; margin-inline: auto; }
+  .credits-list { display: flex; flex-direction: column; gap: 1.1rem; margin-top: 2rem; }
+  .credits-list li { padding: 1.1rem 1.4rem; border-radius: var(--radius-md); background: var(--glass); border: 1px solid var(--glass-border); font-size: .92rem; line-height: 1.7; }
+  .credits-list a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .credit-usage { display: block; margin-top: .3rem; font-size: .82rem; color: var(--ink-mute); }
+  .back-link { display: inline-flex; align-items: center; gap: .4rem; font-weight: 700; color: var(--accent); }
+</style>
+</head>
+<body>
+<header class="nav is-scrolled" style="position:relative;">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">Xal<span>er</span></a>
+    <a class="back-link" href="index.html">← Volver al sitio</a>
+  </div>
+</header>
+<main class="container credits-page">
+  <p class="kicker">Transparencia</p>
+  <h1 class="section-title">Créditos fotográficos</h1>
+  <p class="section-sub">Esta demo usa fotografías de stock bajo licencias Creative Commons / dominio público vía <a href="https://openverse.org" target="_blank" rel="noopener">Openverse</a>, mientras Xaler prepara su propio banco de fotos. Se listan a continuación con su atribución correspondiente.</p>
+  <ul class="credits-list" data-credits>
+    <li>Cargando créditos…</li>
+  </ul>
+</main>
+<script defer src="lib/credits-render.js"></script>
+</body>
+</html>
